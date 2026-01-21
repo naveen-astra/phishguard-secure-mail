@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Keys (sensitive)
+keys/*.pem
+
+# Database
+email_database.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ML Models (if large)
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
